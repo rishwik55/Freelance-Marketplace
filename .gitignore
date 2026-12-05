@@ -1,0 +1,11 @@
+# Ignore everything in root by default
+/*
+
+# Allow only root config/docs, backend/, and frontend/
+!.gitignore
+!README.md
+!backend/
+!frontend/
+
+# Ignore generated backend test output
+backend/test_results.json
